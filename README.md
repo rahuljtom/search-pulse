@@ -9,7 +9,7 @@ A dashboard for daily Google rankings, built on a Google Sheet and the CSV that 
 
 ## Try the demo
 
-Download this repository and open `index.html`. It uses made-up data for example.com. To try an import, use `sample/sample_rankings_overview_20261217.csv`. Demo imports stay in your browser.
+**[Open the demo](https://rahuljtom.github.io/search-pulse/)**, or download this repository and open `index.html`. It uses made-up data for example.com. To try an import, use `sample/sample_rankings_overview_20261217.csv`. Demo imports stay in your browser.
 
 ## Set it up with your own data
 
